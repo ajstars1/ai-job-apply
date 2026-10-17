@@ -1,23 +1,46 @@
+<div align="center">
+
+**English** · [简体中文](https://github.com/ajstars1/ai-job-apply/blob/main/docs/readme/README_zh-CN.md) · [日本語](https://github.com/ajstars1/ai-job-apply/blob/main/docs/readme/README_ja.md) · [한국어](https://github.com/ajstars1/ai-job-apply/blob/main/docs/readme/README_ko.md) · [Español](https://github.com/ajstars1/ai-job-apply/blob/main/docs/readme/README_es.md) · [Português (Brasil)](https://github.com/ajstars1/ai-job-apply/blob/main/docs/readme/README_pt-BR.md) · [हिन्दी](https://github.com/ajstars1/ai-job-apply/blob/main/docs/readme/README_hi.md)
+
+<img src="https://raw.githubusercontent.com/ajstars1/ai-job-apply/main/docs/images/vera.gif" alt="Vera, the ai-job-apply robot, scans a resume and stamps it verified" width="200" />
+
 # ai-job-apply
 
 ### The AI job agent that can't lie about you.
 
-Finds jobs you actually fit, tailors an ATS-ready resume from your real record, applies from your own browser, and keeps track of every reply. It runs inside the agent you already use (Claude Code, Cursor, Codex) as an MCP server, or from the terminal.
+**Finds jobs you actually fit. Tailors an ATS-ready resume from your real record. Applies from your own browser. Tracks every reply.**
 
-[![npm](https://img.shields.io/npm/v/ai-job-apply?color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
-[![CI](https://github.com/ajstars1/ai-job-apply/actions/workflows/ci.yml/badge.svg)](https://github.com/ajstars1/ai-job-apply/actions/workflows/ci.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/ajstars1/ai-job-apply/blob/main/LICENSE)
-[![MCP](https://img.shields.io/badge/MCP-server-5c4ee5)](#use-it-from-your-agent)
+[![npm](https://img.shields.io/npm/v/ai-job-apply?style=flat-square&color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
+[![MCP server](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](#use-it-from-your-agent)
+[![Claude Code skills](https://img.shields.io/badge/Claude_Code-skills-d97757?style=flat-square)](https://github.com/ajstars1/ai-job-apply/tree/main/skills)
+[![CI](https://img.shields.io/github/actions/workflow/status/ajstars1/ai-job-apply/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/ajstars1/ai-job-apply/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](https://github.com/ajstars1/ai-job-apply/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/ajstars1/ai-job-apply?style=flat-square&color=f4c430)](https://github.com/ajstars1/ai-job-apply/stargazers)
 
-<p align="center"><img src="https://raw.githubusercontent.com/ajstars1/ai-job-apply/main/docs/images/demo.svg" alt="ai-job-apply reading a resume like an ATS, refusing inflated claims, and ranking jobs by fit" width="860"></p>
+[Try it](#try-it-on-your-resume-in-10-seconds) · [Why](#why-another-job-tool) · [How it works](#how-it-works) · [Speed and cost](#fast-and-light-on-your-ai-credits) · [Use it from your agent](#use-it-from-your-agent) · [CLI](#cli) · [FAQ](#faq)
 
-**Try it on your resume in 10 seconds** (no account, no API key, nothing to configure):
+<code>npx ai-job-apply ats my-resume.pdf --job &lt;posting-url&gt;</code>
+
+<br />
+
+<img src="https://raw.githubusercontent.com/ajstars1/ai-job-apply/main/docs/images/demo.svg" alt="ai-job-apply reading a resume like an ATS, refusing inflated claims, and ranking jobs by fit" width="860" />
+
+</div>
+
+> [!IMPORTANT]
+> **Its one promise: nothing about you that your record doesn't support.** Every resume line cites a fact from your profile, and a checker blocks numbers, titles and scope words ("solo", "led") those facts don't contain. Missing keywords you really have are suggested; ones you don't are shown as gaps, never added.
+
+## Try it on your resume in 10 seconds
+
+No account, no API key, nothing to configure:
 
 ```bash
 npx ai-job-apply ats my-resume.pdf --job https://jobs.ashbyhq.com/company/job-id
 ```
 
-You see your resume the way an applicant tracking system reads it, and which of the posting's keywords you're missing.
+You see your resume the way an applicant tracking system reads it, and which of the posting's keywords you're missing. `--job` also takes a Greenhouse or Lever link, or a `.txt` file with the posting.
+
+<sub>Meet Vera (from *veritas*, truth). She checks every line of your resume against your record before anything is sent.</sub>
 
 ## Why another job tool?
 
