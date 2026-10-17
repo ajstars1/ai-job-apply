@@ -15,7 +15,7 @@
 [![Claude Code skills](https://img.shields.io/badge/Claude_Code-skills-d97757?style=flat-square)](https://github.com/ajstars1/ai-job-apply/tree/main/skills)
 [![CI](https://img.shields.io/github/actions/workflow/status/ajstars1/ai-job-apply/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/ajstars1/ai-job-apply/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](https://github.com/ajstars1/ai-job-apply/blob/main/LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/ajstars1/ai-job-apply?style=flat-square&color=f4c430)](https://github.com/ajstars1/ai-job-apply/stargazers)
+[![Ranking and ATS checks: 0 LLM tokens](https://img.shields.io/badge/ranking_%2B_ATS-0_LLM_tokens-22c55e?style=flat-square)](https://github.com/ajstars1/ai-job-apply#fast-and-light-on-your-ai-credits)
 
 [Try it](#try-it-on-your-resume-in-10-seconds) · [Why](#why-another-job-tool) · [How it works](#how-it-works) · [Speed and cost](#fast-and-light-on-your-ai-credits) · [Use it from your agent](#use-it-from-your-agent) · [CLI](#cli) · [FAQ](#faq)
 

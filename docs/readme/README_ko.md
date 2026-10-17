@@ -15,7 +15,7 @@
 [![Claude Code skills](https://img.shields.io/badge/Claude_Code-skills-d97757?style=flat-square)](https://github.com/ajstars1/ai-job-apply/tree/main/skills)
 [![CI](https://img.shields.io/github/actions/workflow/status/ajstars1/ai-job-apply/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/ajstars1/ai-job-apply/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](https://github.com/ajstars1/ai-job-apply/blob/main/LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/ajstars1/ai-job-apply?style=flat-square&color=f4c430)](https://github.com/ajstars1/ai-job-apply/stargazers)
+[![Ranking and ATS checks: 0 LLM tokens](https://img.shields.io/badge/ranking_%2B_ATS-0_LLM_tokens-22c55e?style=flat-square)](https://github.com/ajstars1/ai-job-apply#fast-and-light-on-your-ai-credits)
 
 [사용해 보기](https://github.com/ajstars1/ai-job-apply#try-it-on-your-resume-in-10-seconds) · [왜 만들었나](https://github.com/ajstars1/ai-job-apply#why-another-job-tool) · [작동 방식](https://github.com/ajstars1/ai-job-apply#how-it-works) · [속도와 비용](https://github.com/ajstars1/ai-job-apply#fast-and-light-on-your-ai-credits) · [에이전트에서 사용하기](https://github.com/ajstars1/ai-job-apply#use-it-from-your-agent) · [CLI](https://github.com/ajstars1/ai-job-apply#cli) · [자주 묻는 질문](https://github.com/ajstars1/ai-job-apply#faq)
 
