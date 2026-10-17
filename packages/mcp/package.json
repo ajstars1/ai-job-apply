@@ -12,7 +12,7 @@
   },
   "type": "module",
   "bin": {
-    "ai-job-apply": "./dist/bin.js"
+    "ai-job-apply": "dist/bin.js"
   },
   "exports": {
     ".": {
