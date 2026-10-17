@@ -1,0 +1,85 @@
+# Example ai-job-apply profile. Alex Rivera is fictional.
+# Every bullet is a fact with an id and a source. Resumes and answers may only say what these support.
+basics:
+  name: Alex Rivera
+  label: AI Engineer · Agents and Platform
+  email: alex@example.com
+  phone: "+1 555 010 0199"
+  location: { city: Lisbon, country: Portugal }
+  links:
+    - { label: LinkedIn, url: "https://www.linkedin.com/in/alex-rivera/" }
+    - { label: GitHub, url: "https://github.com/alex-rivera" }
+
+work:
+  - id: acme
+    company: Acme Logistics
+    position: Senior Software Engineer
+    start: "2023-02"
+    location: Remote
+    facts:
+      - id: acme-dispatch-agent
+        text: Built a dispatch agent with 14 tools that books carriers over email and phone; it handled 2,300 shipments in its first quarter.
+        source: "repo acme/dispatch, src/agent/tools.ts; Q1 2025 ops report"
+        confirmed: "2026-09-30"
+      - id: acme-platform
+        text: Architected the four-service shipment platform with a team of five engineers; 900+ of my own commits.
+        source: "git shortlog on acme/* repos"
+        confirmed: "2026-09-30"
+      - id: acme-evals
+        text: Designed the evaluation harness that gates every prompt change; teammates implemented the runners.
+        source: "design doc docs/evals.md (author: me)"
+  - id: brightcart
+    company: Brightcart
+    position: Software Engineer
+    start: "2020-06"
+    end: "2023-01"
+    facts:
+      - id: brightcart-search
+        text: Rebuilt product search on Postgres full-text search, cutting p95 latency from 1.8s to 220ms.
+        source: "Brightcart engineering blog post, 2022-03"
+
+projects:
+  - id: trailmix
+    name: trailmix
+    url: "https://github.com/alex-rivera/trailmix"
+    facts:
+      - id: trailmix-oss
+        text: Open-source tracing library for LLM tool calls with 1,200 GitHub stars.
+        source: "github.com/alex-rivera/trailmix"
+
+education:
+  - id: lisbon
+    institution: University of Lisbon
+    studyType: BSc
+    area: Computer Science
+    end: "2020"
+
+skills:
+  - { name: Languages, keywords: [TypeScript, Python, SQL] }
+  - { name: AI, keywords: [tool calling, RAG, evals, MCP] }
+
+preferences:
+  remoteOnly: true
+  salaryFloor: [{ currency: EUR, amount: 90000, period: year }]
+  workAuthorization:
+    - { country: Portugal, authorized: true, needsSponsorship: false }
+  # What `ai-job-apply discover` looks for on the boards you watch.
+  search:
+    titles: [engineer, developer]
+    exclude: [manager, intern, mobile]
+    prefer: [backend, platform, payments]
+    regions: [EMEA, Europe]
+    maxAgeDays: 60
+
+# Standard form answers. Each has a source, like a fact; cite one in text_check as `answer:<id>`.
+# A bare string is shorthand for { text: ..., source: "stated by me" }.
+answers:
+  notice-period: { text: "Four weeks", source: "employment contract, clause 9" }
+  start-date: { text: "Four weeks after an offer is signed", source: "stated by me" }
+  work-authorization: { text: "Authorized to work in Portugal and the EU; no sponsorship needed", source: "Portuguese residence permit" }
+  location-timezone: { text: "Lisbon, Portugal (WET/WEST)", source: "stated by me" }
+  us-hours: { text: "Can overlap with US East Coast hours until 19:00 Lisbon time", source: "stated by me" }
+  years-experience: { text: "6 years of professional software engineering (2020 to present)", source: "work history above" }
+  compensation: { text: "EUR 90,000 base or above per year, open to discussing the full package", source: "stated by me" }
+  how-did-you-hear: { text: "The company's careers page", source: "stated by me" }
+  why-remote: I've worked remotely since 2020 and keep a fixed overlap with European and US East Coast hours.

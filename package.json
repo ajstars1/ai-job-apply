@@ -1,0 +1,29 @@
+{
+  "name": "ai-job-apply-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "The AI job agent that can't lie about you: finds jobs that fit, tailors an ATS-ready resume from your real record, applies from your own browser, and tracks replies. MCP + CLI.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w ai-job-apply-core -w ai-job-apply-render -w ai-job-apply",
+    "typecheck": "npm run typecheck -w ai-job-apply-core -w ai-job-apply-render -w ai-job-apply",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajstars1/ai-job-apply.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "esbuild": "0.28.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

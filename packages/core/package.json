@@ -1,0 +1,50 @@
+{
+  "name": "ai-job-apply-core",
+  "version": "0.1.0",
+  "description": "ai-job-apply core: the fact-ledger profile, the claim checker that keeps resumes truthful, and fast keyword matching (BM25).",
+  "license": "Apache-2.0",
+  "author": "Ayush Jamwal (https://github.com/ajstars1)",
+  "homepage": "https://github.com/ajstars1/ai-job-apply#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajstars1/ai-job-apply.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/__tests__",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "node ../../scripts/copy-legal.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1",
+    "zod": "^4.6.5"
+  },
+  "keywords": [
+    "resume",
+    "claim-checker",
+    "ats",
+    "bm25",
+    "job-search"
+  ]
+}

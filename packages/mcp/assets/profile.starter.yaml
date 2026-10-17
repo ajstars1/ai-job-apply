@@ -1,0 +1,40 @@
+# ai-job-apply profile: your fact ledger.
+# Resumes and application answers may only say what these facts support.
+# Every fact needs an id (lowercase-with-dashes) and a source you could show someone:
+# a repo path, a document, a link, or "confirmed by me". Keep numbers exact.
+basics:
+  name: Your Name
+  label: Your headline (e.g. Senior Software Engineer · Payments)
+  email: you@example.com
+  phone: "+1 555 000 0000"
+  location: { city: City, country: Country }
+  links:
+    - { label: LinkedIn, url: "https://www.linkedin.com/in/your-handle/" }
+    - { label: GitHub, url: "https://github.com/your-handle" }
+
+work:
+  - id: current-job
+    company: Company
+    position: Your Title
+    start: "2023-01"        # YYYY-MM; leave out `end` for a current role
+    location: Remote
+    facts:
+      - id: current-job-main-win
+        text: What you built and the measurable result, exactly as you'd defend it in an interview.
+        source: "where this can be verified"
+        confirmed: "2026-01-01"
+
+projects: []
+education: []
+
+skills:
+  - { name: Languages, keywords: [TypeScript, Python] }
+
+preferences:
+  remoteOnly: true
+
+# Standard form answers, each with a source. Cite one in text_check as answer:<id>.
+answers:
+  notice-period: { text: "Two weeks", source: "stated by me" }
+  # work-authorization: { text: "...", source: "..." }
+  # compensation: { text: "...", source: "stated by me" }

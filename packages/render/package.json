@@ -1,0 +1,52 @@
+{
+  "name": "ai-job-apply-render",
+  "version": "0.1.0",
+  "description": "ai-job-apply render: truthful resumes to PDF with Typst, and an ATS check of the rendered text layer.",
+  "license": "Apache-2.0",
+  "author": "Ayush Jamwal (https://github.com/ajstars1)",
+  "homepage": "https://github.com/ajstars1/ai-job-apply#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajstars1/ai-job-apply.git",
+    "directory": "packages/render"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/__tests__",
+    "templates",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "node ../../scripts/copy-legal.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "ai-job-apply-core": "0.1.0",
+    "@myriaddreamin/typst-ts-node-compiler": "0.7.0",
+    "unpdf": "1.8.1"
+  },
+  "keywords": [
+    "resume",
+    "pdf",
+    "typst",
+    "ats",
+    "resume-builder"
+  ]
+}

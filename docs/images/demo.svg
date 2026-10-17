@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" role="img" aria-label="Terminal: ai-job-apply checks a resume the way an ATS reads it, lists keyword gaps it will not invent, and blocks inflated claims">
+  <style>
+    .t { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #d4d4d8; white-space: pre; }
+    .p { fill: #a78bfa; }
+    .c { fill: #f4f4f5; font-weight: 600; }
+    .ok { fill: #4ade80; }
+    .warn { fill: #fbbf24; }
+    .bad { fill: #f87171; }
+    .dim { fill: #a1a1aa; }
+  </style>
+  <rect width="920" height="470" rx="12" fill="#18181b"/>
+  <rect width="920" height="36" rx="12" fill="#27272a"/>
+  <rect y="24" width="920" height="12" fill="#27272a"/>
+  <circle cx="22" cy="18" r="6" fill="#f87171"/>
+  <circle cx="42" cy="18" r="6" fill="#fbbf24"/>
+  <circle cx="62" cy="18" r="6" fill="#4ade80"/>
+  <text x="460" y="23" text-anchor="middle" class="t dim">ai-job-apply</text>
+
+  <text x="24" y="72" class="t"><tspan class="p">$ </tspan><tspan class="c">npx ai-job-apply ats resume.pdf --job posting.txt</tspan></text>
+  <text x="24" y="100" class="t"><tspan class="ok">ATS:</tspan> 1 page(s), 845 characters of text, contact details and section order readable</text>
+  <text x="24" y="124" class="t"><tspan class="ok">Keywords:</tspan> 69% of the posting's weight (9/14 terms)</text>
+  <text x="24" y="148" class="t"><tspan class="warn">Gaps (not in your profile, don't claim):</tspan> Embeddings, Vector database,</text>
+  <text x="24" y="172" class="t">  Observability, Kubernetes, Terraform</text>
+
+  <text x="24" y="222" class="t"><tspan class="p">$ </tspan><tspan class="c">npx ai-job-apply check new-resume.txt</tspan></text>
+  <text x="24" y="250" class="t"><tspan class="bad">✗ new-resume.txt: 3 issue(s)</tspan></text>
+  <text x="24" y="274" class="t">  <tspan class="bad">number</tspan>  "30-tool" isn't supported by your profile</text>
+  <text x="24" y="298" class="t">  <tspan class="bad">number</tspan>  "3,000+ commits" isn't supported by your profile</text>
+  <text x="24" y="322" class="t">  <tspan class="bad">scope </tspan>  "solo" claims more credit than your profile supports</text>
+
+  <text x="24" y="372" class="t"><tspan class="p">$ </tspan><tspan class="c">npx ai-job-apply discover</tspan></text>
+  <text x="24" y="400" class="t"><tspan class="ok">✓</tspan> Senior AI Engineer · Acme · Remote, EMEA · <tspan class="ok">fit 86% of 14 keywords</tspan></text>
+  <text x="24" y="424" class="t"><tspan class="warn">?</tspan> Platform Engineer · Beta · Remote · fit 71% · <tspan class="warn">must be based in United States</tspan></text>
+  <text x="24" y="448" class="t dim">76 company boards, 6,221 postings filtered and ranked in 20s · 0 LLM tokens</text>
+</svg>

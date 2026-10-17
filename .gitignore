@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.tgz
+.env
+.env.*
+packages/*/LICENSE
+packages/*/NOTICE
+# Never commit a real profile or generated resumes
+profile.yaml
+!examples/**/profile.yaml
+out/

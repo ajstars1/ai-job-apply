@@ -1,0 +1,69 @@
+{
+  "name": "ai-job-apply",
+  "version": "0.1.0",
+  "description": "The AI job agent that can't lie about you. Finds jobs that fit, tailors an ATS-ready resume from your real record, applies from your own browser, tracks replies and follow-ups. MCP server + CLI for Claude Code, Cursor, Codex.",
+  "license": "Apache-2.0",
+  "author": "Ayush Jamwal (https://github.com/ajstars1)",
+  "homepage": "https://github.com/ajstars1/ai-job-apply#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajstars1/ai-job-apply.git",
+    "directory": "packages/mcp"
+  },
+  "type": "module",
+  "bin": {
+    "ai-job-apply": "./dist/bin.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/__tests__",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "node ../../scripts/copy-legal.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "ai-job-apply-core": "0.1.0",
+    "ai-job-apply-render": "0.1.0",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "zod": "^4.6.5"
+  },
+  "keywords": [
+    "ai",
+    "job-search",
+    "job-application",
+    "resume",
+    "cv",
+    "ats",
+    "ats-resume",
+    "resume-tailoring",
+    "auto-apply",
+    "job-hunting",
+    "career",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "ai-agent",
+    "llm",
+    "cover-letter",
+    "interview-preparation"
+  ]
+}
