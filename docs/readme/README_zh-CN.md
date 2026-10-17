@@ -6,9 +6,9 @@
 
 # ai-job-apply
 
-### 不会替你撒谎的 AI 求职 Agent。
+### 在你睡觉时替你投递求职申请的 AI。
 
-**只找你真正匹配的职位。基于你的真实履历定制 ATS 友好的简历。在你自己的浏览器中投递。跟踪每一封回复。**
+**找到适合你的职位。为每个职位量身定制简历。在你自己的浏览器中填写并提交表单。持续跟进。醒来时，报告已经在等你。**
 
 [![npm](https://img.shields.io/npm/v/ai-job-apply?style=flat-square&color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
 [![MCP server](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](https://github.com/ajstars1/ai-job-apply#use-it-from-your-agent)
@@ -28,7 +28,7 @@
 </div>
 
 > [!IMPORTANT]
-> **它只有一个承诺：你的履历无法支撑的内容，一个字都不写。** 简历的每一行都引用你档案中的一条事实，检查器会拦截这些事实中没有的数字、头衔和范围词（“solo”、“led”）。你确实具备但缺失的关键词会作为建议给出；你不具备的则显示为差距，绝不会被添加。
+> **量身定制，绝不编造。** 每份申请都会针对对应职位重写，而每一行依然来自你的真实经历：检查器会拦截你的履历中没有的数字、头衔和范围词（“solo”、“led”）。无论面试还是背景调查，都不会露馅。
 
 ## 10 秒内用你的简历试一试
 
@@ -42,9 +42,9 @@ npx ai-job-apply ats my-resume.pdf --job https://jobs.ashbyhq.com/company/job-id
 
 ## 为什么还要再做一个求职工具？
 
-自动投递机器人海量发送千篇一律的申请。AI 简历写手不断“润色”你的经历，直到第一轮面试就露馅。招聘方早已学会识别这两种情况。
+投递本身已经成了一份工作。拿到一次面试要投几十份申请，而每一份都需要定制的简历和单独的表单。你的晚上和周末就这样没了。
 
-ai-job-apply 押注相反的方向：**更少、更好、而且真实的申请。**
+ai-job-apply 会在夜里替你完成这些工作。和那些把同一份通用简历到处乱投的机器人不同，**每份申请都针对对应职位量身定制，而且每一行依然真实。**
 
 | | 自动投递机器人 | AI 简历写手 | **ai-job-apply** |
 |---|---|---|---|

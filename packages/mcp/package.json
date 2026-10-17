@@ -1,7 +1,7 @@
 {
   "name": "ai-job-apply",
-  "version": "0.1.1",
-  "description": "The AI job agent that can't lie about you. Finds jobs that fit, tailors an ATS-ready resume from your real record, applies from your own browser, tracks replies and follow-ups. MCP server + CLI for Claude Code, Cursor, Codex.",
+  "version": "0.1.2",
+  "description": "The AI that applies to jobs for you while you sleep. Finds jobs you fit, tailors your resume for each one, fills and submits the forms in your own browser, follows up. MCP server + CLI for Claude Code, Cursor, Codex.",
   "license": "Apache-2.0",
   "author": "Ayush Jamwal (https://github.com/ajstars1)",
   "homepage": "https://github.com/ajstars1/ai-job-apply#readme",

@@ -6,9 +6,9 @@
 
 # ai-job-apply
 
-### El agente de empleo con IA que no puede mentir sobre ti.
+### La IA que se postula a empleos por ti mientras duermes.
 
-**Encuentra empleos para los que de verdad encajas. Adapta un currículum listo para ATS a partir de tu historial real. Postula desde tu propio navegador. Hace seguimiento de cada respuesta.**
+**Encuentra empleos para los que encajas. Adapta tu currículum para cada uno. Completa y envía los formularios desde tu propio navegador. Hace el seguimiento. Te despiertas con un informe.**
 
 [![npm](https://img.shields.io/npm/v/ai-job-apply?style=flat-square&color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
 [![MCP server](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](https://github.com/ajstars1/ai-job-apply#use-it-from-your-agent)
@@ -28,7 +28,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Su única promesa: nada sobre ti que tu historial no respalde.** Cada línea del currículum cita un hecho de tu perfil, y un verificador bloquea cifras, cargos y palabras de alcance ("solo", "led") que esos hechos no contienen. Las palabras clave que te faltan pero sí tienes se sugieren; las que no tienes se muestran como brechas, nunca se añaden.
+> **Adaptado, nunca inventado.** Cada postulación se reescribe para su anuncio, y cada línea sigue saliendo de tu experiencia real: un verificador bloquea cifras, cargos y palabras de alcance ("solo", "led") que tu historial no contiene. Nada se desmorona en la entrevista ni en la verificación de antecedentes.
 
 ## Pruébalo con tu currículum en 10 segundos
 
@@ -42,9 +42,9 @@ Ves tu currículum tal como lo lee un sistema de seguimiento de candidatos, y qu
 
 ## ¿Por qué otra herramienta de empleo?
 
-Los bots de postulación automática disparan cientos de solicitudes genéricas. Los redactores de currículum con IA "mejoran" tu experiencia hasta que se desmorona en la primera entrevista. Los reclutadores ya aprendieron a detectar ambas cosas.
+Postular se ha convertido en un trabajo en sí mismo. Hacen falta decenas de postulaciones para conseguir una entrevista, y cada una pide un currículum adaptado y su propio formulario. Ahí se van tus tardes y tus fines de semana.
 
-ai-job-apply apuesta por lo contrario: **menos postulaciones, mejores y verdaderas.**
+ai-job-apply hace ese trabajo por ti, de noche. A diferencia de los bots que reparten el mismo currículum genérico por todas partes, **cada postulación se adapta a su anuncio, y cada línea sigue siendo verdad.**
 
 | | Bots de postulación automática | Redactores de currículum con IA | **ai-job-apply** |
 |---|---|---|---|

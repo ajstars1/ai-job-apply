@@ -6,9 +6,9 @@
 
 # ai-job-apply
 
-### The AI job agent that can't lie about you.
+### The AI that applies to jobs for you while you sleep.
 
-**Finds jobs you actually fit. Tailors an ATS-ready resume from your real record. Applies from your own browser. Tracks every reply.**
+**Finds jobs you fit. Tailors your resume for each one. Fills and submits the forms in your own browser. Follows up. You wake up to a report.**
 
 [![npm](https://img.shields.io/npm/v/ai-job-apply?style=flat-square&color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
 [![MCP server](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](#use-it-from-your-agent)
@@ -28,7 +28,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Its one promise: nothing about you that your record doesn't support.** Every resume line cites a fact from your profile, and a checker blocks numbers, titles and scope words ("solo", "led") those facts don't contain. Missing keywords you really have are suggested; ones you don't are shown as gaps, never added.
+> **Tailored, never made up.** Every application is rewritten for its posting, and every line still comes from your real experience: a checker blocks numbers, titles and scope words ("solo", "led") your record doesn't contain. Nothing falls apart in the interview or the background check.
 
 ## Try it on your resume in 10 seconds
 
@@ -44,9 +44,9 @@ You see your resume the way an applicant tracking system reads it, and which of 
 
 ## Why another job tool?
 
-Auto-apply bots spray hundreds of generic applications. AI resume writers "enhance" your experience until it falls apart in the first interview. Recruiters have learned to spot both.
+Applying has become the job. It takes dozens of applications to land one interview, and every one wants a tailored resume and its own form. That's your evenings and weekends, gone.
 
-ai-job-apply takes the opposite bet: **fewer, better applications that are true.**
+ai-job-apply does that work for you, overnight. Unlike bots that spray one generic resume everywhere, **every application is tailored to its posting, and every line is still true.**
 
 | | Auto-apply bots | AI resume writers | **ai-job-apply** |
 |---|---|---|---|

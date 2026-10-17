@@ -6,9 +6,9 @@
 
 # ai-job-apply
 
-### O agente de vagas com IA que não consegue mentir sobre você.
+### A IA que se candidata a vagas por você enquanto você dorme.
 
-**Encontra vagas que realmente combinam com você. Adapta um currículo pronto para ATS a partir do seu histórico real. Se candidata pelo seu próprio navegador. Acompanha cada resposta.**
+**Encontra vagas que combinam com você. Adapta seu currículo para cada uma. Preenche e envia os formulários no seu próprio navegador. Faz o follow-up. Você acorda com um relatório.**
 
 [![npm](https://img.shields.io/npm/v/ai-job-apply?style=flat-square&color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
 [![MCP server](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](https://github.com/ajstars1/ai-job-apply#use-it-from-your-agent)
@@ -28,7 +28,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Sua única promessa: nada sobre você que o seu histórico não sustente.** Cada linha do currículo cita um fato do seu perfil, e um verificador bloqueia números, cargos e palavras de escopo ("solo", "led") que esses fatos não contêm. Palavras-chave que faltam e que você realmente tem são sugeridas; as que você não tem aparecem como lacunas, nunca são adicionadas.
+> **Adaptado, nunca inventado.** Cada candidatura é reescrita para a vaga, e cada linha continua vindo da sua experiência real: um verificador bloqueia números, cargos e palavras de escopo ("solo", "led") que o seu histórico não contém. Nada desmorona na entrevista nem na checagem de antecedentes.
 
 ## Teste no seu currículo em 10 segundos
 
@@ -42,9 +42,9 @@ Você vê seu currículo do jeito que um sistema de rastreamento de candidatos o
 
 ## Por que mais uma ferramenta de vagas?
 
-Bots de candidatura automática disparam centenas de candidaturas genéricas. Redatores de currículo com IA "melhoram" sua experiência até ela desmoronar na primeira entrevista. Recrutadores já aprenderam a identificar os dois.
+Se candidatar virou um trabalho por si só. São dezenas de candidaturas para conseguir uma entrevista, e cada uma pede um currículo adaptado e um formulário próprio. Lá se vão suas noites e seus fins de semana.
 
-O ai-job-apply aposta no contrário: **menos candidaturas, melhores e verdadeiras.**
+O ai-job-apply faz esse trabalho por você, durante a noite. Diferente dos bots que espalham o mesmo currículo genérico por todo lado, **cada candidatura é adaptada à vaga, e cada linha continua sendo verdade.**
 
 | | Bots de candidatura automática | Redatores de currículo com IA | **ai-job-apply** |
 |---|---|---|---|

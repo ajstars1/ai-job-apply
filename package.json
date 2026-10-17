@@ -2,7 +2,7 @@
   "name": "ai-job-apply-monorepo",
   "private": true,
   "version": "0.0.0",
-  "description": "The AI job agent that can't lie about you: finds jobs that fit, tailors an ATS-ready resume from your real record, applies from your own browser, and tracks replies. MCP + CLI.",
+  "description": "The AI that applies to jobs for you while you sleep: finds jobs you fit, tailors your resume for each one, fills and submits the forms in your own browser, and follows up. MCP + CLI.",
   "license": "Apache-2.0",
   "type": "module",
   "engines": {

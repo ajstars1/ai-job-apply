@@ -6,9 +6,9 @@
 
 # ai-job-apply
 
-### वो AI job agent जो आपके बारे में झूठ नहीं बोल सकता।
+### वो AI जो आपके सोते वक्त आपके लिए jobs पर apply करता है।
 
-**ऐसी jobs ढूंढता है जिनके लिए आप सच में fit हैं। आपके असली record से ATS-ready resume तैयार करता है। आपके अपने browser से apply करता है। हर reply को track करता है।**
+**आपके fit वाली jobs ढूंढता है। हर job के लिए आपका resume tailor करता है। आपके अपने browser में forms भरता और submit करता है। Follow up करता है। सुबह उठते ही आपके सामने एक report होती है।**
 
 [![npm](https://img.shields.io/npm/v/ai-job-apply?style=flat-square&color=cb3837&label=npm)](https://www.npmjs.com/package/ai-job-apply)
 [![MCP server](https://img.shields.io/badge/MCP-server-5c4ee5?style=flat-square)](https://github.com/ajstars1/ai-job-apply#use-it-from-your-agent)
@@ -28,7 +28,7 @@
 </div>
 
 > [!IMPORTANT]
-> **इसका एक ही वादा: आपके बारे में ऐसा कुछ नहीं जो आपका record साबित न करे।** Resume की हर line आपकी profile के किसी fact को cite करती है, और एक checker उन numbers, titles और scope words ("solo", "led") को रोक देता है जो उन facts में नहीं हैं। जो keywords missing हैं पर असल में आपके पास हैं, वो suggest किए जाते हैं; जो आपके पास नहीं हैं, वो gaps के रूप में दिखते हैं, कभी जोड़े नहीं जाते।
+> **Tailored, पर कभी मनगढ़ंत नहीं।** हर application उसकी posting के हिसाब से दोबारा लिखी जाती है, और हर line फिर भी आपके असली experience से आती है: एक checker उन numbers, titles और scope words ("solo", "led") को रोक देता है जो आपके record में नहीं हैं। Interview हो या background check, कहीं पोल नहीं खुलती।
 
 ## 10 सेकंड में अपने resume पर आज़माएं
 
@@ -42,9 +42,9 @@ npx ai-job-apply ats my-resume.pdf --job https://jobs.ashbyhq.com/company/job-id
 
 ## एक और job tool क्यों?
 
-Auto-apply bots सैकड़ों generic applications भेज देते हैं। AI resume writers आपके experience को इतना "बेहतर" बना देते हैं कि पहले ही interview में पोल खुल जाती है। Recruiters अब दोनों को पहचानना सीख चुके हैं।
+Apply करना ही अपने आप में एक job बन गया है। एक interview पाने के लिए दर्जनों applications भेजनी पड़ती हैं, और हर एक को tailored resume और अपना अलग form चाहिए। आपकी शामें और weekends, सब इसी में चले जाते हैं।
 
-ai-job-apply उल्टा दांव लगाता है: **कम applications, पर बेहतर और सच्ची।**
+ai-job-apply यह काम रात भर में आपके लिए कर देता है। उन bots की तरह नहीं जो एक ही generic resume हर जगह भेज देते हैं, **हर application उसकी posting के हिसाब से tailor होती है, और हर line फिर भी सच होती है।**
 
 | | Auto-apply bots | AI resume writers | **ai-job-apply** |
 |---|---|---|---|

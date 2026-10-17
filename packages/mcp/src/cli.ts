@@ -17,7 +17,7 @@ const err = (line: string): void => {
   process.stderr.write(`${line}\n`);
 };
 
-const USAGE = `ai-job-apply: the AI job agent that can't lie about you
+const USAGE = `ai-job-apply: the AI that applies to jobs for you while you sleep
 
   ai-job-apply                     run the MCP server (stdio), for Claude Code, Cursor, …
   ai-job-apply ats <resume.pdf> [--job <url|file.txt>]
