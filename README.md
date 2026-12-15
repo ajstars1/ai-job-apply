@@ -215,4 +215,4 @@ Issues and pull requests are welcome, especially new ATS adapters and lexicon te
 
 ## License
 
-[Apache-2.0](https://github.com/ajstars1/ai-job-apply/blob/main/LICENSE)
+[Apache-2.0](https://github.com/ajstars1/ai-job-apply/blob/main/LICENSE). Made by [Ayush Jamwal](https://ajstars.in).
